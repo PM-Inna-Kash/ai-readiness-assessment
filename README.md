@@ -14,8 +14,8 @@
 ### 🧠 Product Thinking: The 16-Hour MVP Strategy
 To deliver this tool within a single weekend, I applied a **"Bias toward Shipping"** methodology:
 * **Ruthless Prioritization**: I focused only on the "Role-Selection to AI-Output" flow, cutting out any administrative overhead.
-* **Fast Validation**: Used the Gemini API to handle complex logic instantly, bypassing weeks of manual prompts or backend architecture.
-* **Scalable Foundation**: Chose Next.js and Supabase to ensure the tool isn't just a demo, but a production-ready base for enterprise features.
+* **Focused AI prototype**: Used the Gemini API to generate structured recommendations within a scoped role-selection flow. Current output quality and processing times have not been independently retested.
+* **Extensible prototype**: Chose Next.js and Supabase as a foundation for further development. Production readiness, scalability and security require separate validation.
 
 ### 🛠 Technical Architecture
 ### 📸 Interface Preview
@@ -29,15 +29,15 @@ I managed the full delivery cycle of this MVP to demonstrate a modern, scalable 
 - **Deployment:** [Vercel](https://vercel.com/)
 
 ### 📊 PM Value & Features
-- **Project Discovery**: Automated identification of high-ROI automation areas to avoid "efficiency debt."
-- **Compliance & Risk**: Built-in flagging for Canadian (PIPEDA/AIDA) and US regulatory alignment.
-- **SOP Generation**: Turns vague goals into a repeatable, documented system on "rails."
-- **Stakeholder Ready**: Instant reports designed for executive-level decision-making.
+- **Project Discovery**: Identifies potential automation opportunities for human review and prioritization; ROI is not independently measured.
+- **Compliance & Risk**: Highlights topics for further privacy and regulatory review; it does not determine legal compliance.
+- **SOP Generation**: Produces draft workflow documentation for review and refinement.
+- **Stakeholder Review**: Generates draft reports to support discussions and decision-making; results require human validation.
 
 ---
 
 ### 👩‍💻 About Me
-I am a **Fractional Product & AI Lead** based in Canada. I specialize in paying off "Management Debt" by replacing late-night heroism with predictable systems. My focus is on technical delivery where AI meets operations—ensuring that technology solves business problems instead of creating new ones.
+I am a **Commercial, Product & AI Implementation Lead** with a B2B client-facing career spanning 19 years since 2007. I specialize in paying off "Management Debt" by replacing late-night heroism with predictable systems. My focus is on technical delivery where AI meets operations—ensuring that technology solves business problems instead of creating new ones.
 
 ---
 
